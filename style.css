@@ -1,0 +1,171 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px 0;
+}
+
+/* Header */
+header {
+  background: #4a90e2;
+  color: white;
+  text-align: center;
+  padding: 40px 0;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-top: 5px;
+}
+
+/* Navigation */
+nav {
+  background: #333;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 10px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 15px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background: #4a90e2;
+  border-radius: 5px;
+}
+
+/* Sections */
+section {
+  margin: 40px 0;
+}
+
+h2 {
+  color: #4a90e2;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+  border-bottom: 2px solid #ddd;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+ul li {
+  margin: 10px 0;
+}
+
+/* Contact */
+#contact a {
+  color: #4a90e2;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #333;
+  color: white;
+  padding: 15px 0;
+  margin-top: 40px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+
+/* About Section */
+#about {
+  background: #fff;
+  border-left: 5px solid #4a90e2;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Education Section */
+#education {
+  background: #e3f2fd;
+  border-left: 5px solid #2196f3;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Skills Section */
+#skills {
+  background: #fce4ec;
+  border-left: 5px solid #e91e63;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.skills-grid span {
+  display: inline-block;
+  background: #fff;
+  color: #e91e63;
+  border: 1px solid #e91e63;
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/* Activities Section */
+#activities {
+  background: #f3e5f5;
+  border-left: 5px solid #9c27b0;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba
+/*resume-content*/
+ {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#resume-content h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+#resume-content ul {
+  list-style-type: disc;
+  margin-left: 20px;
+}
+
+#resume-content blockquote {
+  font-style: italic;
+  color: #555;
+  margin: 10px 0;
+}
